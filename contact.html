@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Ryan Marketing</title>
+  <meta name="description" content="Contact Ryan Marketing for a free 30-minute marketing audit. We reply within one business day." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">R</span>
+        <span>Ryan<strong>Marketing</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Get a Free Audit</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero" style="--hero-img: url('images/contact.jpg')">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></div>
+        <h1>Let's talk about growing your business</h1>
+        <p>Book a free 30-minute marketing audit or just say hello. We reply within one business day.</p>
+      </div>
+    </section>
+
+    <!-- ===== INFO CARDS ===== -->
+    <section style="padding-bottom:40px">
+      <div class="container info-grid">
+        <div class="info-card reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <h3>Call Us</h3><p>+1 (555) 123-4567</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM22 6l-10 7L2 6"/></svg></div>
+          <h3>Email Us</h3><p>hello@ryanmarketing.com</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3>Visit Us</h3><p>123 Market Street, Suite 400</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Office Hours</h3><p>Mon – Fri, 9:00 am – 6:00 pm</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FORM ===== -->
+    <section class="section" style="padding-top:60px">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Get a Free Audit</span>
+          <h2>Tell us about your project</h2>
+          <p>Fill in the form and a strategist will get back to you with ideas tailored to your business.</p>
+        </div>
+        <div class="contact-page-grid">
+          <div class="office-card reveal">
+            <img src="images/contact.jpg" alt="Two colleagues celebrating with a high five" />
+            <div class="office-info">
+              <h3>What happens next?</h3>
+              <p>1. We review your website and marketing.<br />2. We hop on a free 30-minute call.<br />3. You get a clear, no-obligation growth plan.</p>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <label>Full Name<input type="text" name="name" placeholder="John Doe" required /></label>
+              <label>Email<input type="email" name="email" placeholder="john@company.com" required /></label>
+            </div>
+            <div class="form-row">
+              <label>Phone<input type="tel" name="phone" placeholder="+1 555 000 0000" /></label>
+              <label>Company Website<input type="url" name="website" placeholder="https://yourcompany.com" /></label>
+            </div>
+            <div class="form-row">
+              <label>Service
+                <select name="service">
+                  <option>SEO</option><option>Social Media</option><option>PPC &amp; Paid Ads</option>
+                  <option>Content Marketing</option><option>Web Design</option><option>Email Marketing</option><option>Not sure yet</option>
+                </select>
+              </label>
+              <label>Monthly Budget
+                <select name="budget">
+                  <option>Under $1,000</option><option>$1,000 – $3,000</option><option>$3,000 – $10,000</option><option>$10,000+</option>
+                </select>
+              </label>
+            </div>
+            <label>Tell us about your goals<textarea name="message" rows="5" placeholder="What would you like to achieve in the next 6–12 months?"></textarea></label>
+            <button type="submit" class="btn btn-primary btn-block">Get My Free Audit</button>
+            <p class="form-msg" id="formMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Before you reach out</h2>
+        </div>
+        <div class="faq reveal">
+          <details open><summary>Is the marketing audit really free?</summary><p>Yes. The 30-minute audit is completely free, with no obligation to sign up for anything.</p></details>
+          <details><summary>How quickly will you reply?</summary><p>We reply to every enquiry within one business day, usually much sooner.</p></details>
+          <details><summary>Do you work with clients remotely?</summary><p>Yes. Most of our clients work with us remotely through video calls, email and their live reporting dashboard.</p></details>
+          <details><summary>What's the minimum budget?</summary><p>Our plans start at $499/month. We'll recommend what makes sense for your goals during the audit.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-light"><span class="logo-mark">R</span><span>Ryan<strong>Marketing</strong></span></a>
+        <p>Data-driven digital marketing that helps businesses grow faster and smarter.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="services.html#seo">SEO</a><a href="services.html#social">Social Media</a><a href="services.html#ppc">PPC &amp; Paid Ads</a><a href="services.html#content">Content Marketing</a><a href="services.html#web">Web Design</a><a href="services.html#email">Email Marketing</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a><a href="index.html#work">Case Studies</a><a href="index.html#pricing">Pricing</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Monthly marketing tips, straight to your inbox.</p>
+        <form class="newsletter">
+          <input type="email" placeholder="Your email" required aria-label="Email" />
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span class="year"></span> Ryan Marketing. All rights reserved.</p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <a href="#" class="back-top" id="backTop" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

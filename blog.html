@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog | Ryan Marketing</title>
+  <meta name="description" content="Marketing insights and growth playbooks on SEO, paid ads, social media, content and AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">R</span>
+        <span>Ryan<strong>Marketing</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Get a Free Audit</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero" style="--hero-img: url('images/blog-content.jpg')">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>Blog</span></div>
+        <h1>Marketing insights &amp; growth playbooks</h1>
+        <p>Practical tips on SEO, ads, social media and AI from the team that runs campaigns every day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Featured post -->
+        <article class="featured-post reveal">
+          <div class="fp-img"><img src="images/blog-ai.jpg" alt="3D AI letters on a digital network background" /></div>
+          <div class="fp-body">
+            <span class="tag">Featured · AI</span>
+            <h2><a href="blog-post.html">AI in Digital Marketing: 7 Ways to Grow Faster in 2027</a></h2>
+            <p>AI is changing how brands research, create and optimise campaigns. Here are seven practical ways to use it today without losing the human touch.</p>
+            <div class="post-meta"><span>By Emily Carter</span><span>Dec 15, 2026</span><span>8 min read</span></div>
+            <a href="blog-post.html" class="btn btn-primary" style="margin-top:24px; align-self:flex-start">Read Article</a>
+          </div>
+        </article>
+
+        <!-- Category filters -->
+        <div class="filters reveal" data-target=".post-card">
+          <button class="filter active" data-filter="all">All Posts</button>
+          <button class="filter" data-filter="seo">SEO</button>
+          <button class="filter" data-filter="ads">Paid Ads</button>
+          <button class="filter" data-filter="social">Social Media</button>
+          <button class="filter" data-filter="content">Content &amp; Web</button>
+        </div>
+
+        <div class="blog-grid">
+          <article class="post-card reveal" data-cat="seo">
+            <a href="blog-post.html" class="post-thumb"><img src="images/svc-seo.jpg" alt="SEO dashboard on a laptop" loading="lazy" /></a>
+            <div class="post-body"><span class="tag">SEO</span><h3><a href="blog-post.html">10 SEO Strategies That Still Work in 2027</a></h3><p>Search keeps changing, but these proven tactics keep driving organic traffic and sales.</p><div class="post-meta"><span>Robert Hayes</span><span>Dec 10, 2026</span></div></div>
+          </article>
+          <article class="post-card reveal" data-cat="ads">
+            <a href="blog-post.html" class="post-thumb"><img src="images/blog-ppc.jpg" alt="Two people reviewing ads on a laptop" loading="lazy" /></a>
+            <div class="post-body"><span class="tag">Paid Ads</span><h3><a href="blog-post.html">How to Cut Your Google Ads Cost Per Lead in Half</a></h3><p>The bidding, targeting and landing page fixes we use to make ad budgets go further.</p><div class="post-meta"><span>Daniel Brooks</span><span>Dec 4, 2026</span></div></div>
+          </article>
+          <article class="post-card reveal" data-cat="seo">
+            <a href="blog-post.html" class="post-thumb"><img src="images/blog-analytics.jpg" alt="Analytics report on a laptop" loading="lazy" /></a>
+            <div class="post-body"><span class="tag">SEO</span><h3><a href="blog-post.html">The Beginner's Guide to Google Analytics 4</a></h3><p>Set up GA4 the right way and learn the five reports every business owner should check.</p><div class="post-meta"><span>Robert Hayes</span><span>Nov 27, 2026</span></div></div>
+          </article>
+          <article class="post-card reveal" data-cat="social">
+            <a href="blog-post.html" class="post-thumb"><img src="images/svc-social.jpg" alt="Social media apps on a phone" loading="lazy" /></a>
+            <div class="post-body"><span class="tag">Social Media</span><h3><a href="blog-post.html">Instagram Reels Strategy: Turn Views Into Sales</a></h3><p>A simple framework for Reels that build trust and move followers toward buying.</p><div class="post-meta"><span>Mia Chen</span><span>Nov 20, 2026</span></div></div>
+          </article>
+          <article class="post-card reveal" data-cat="content">
+            <a href="blog-post.html" class="post-thumb"><img src="images/blog-content.jpg" alt="Laptop, coffee and notepad on a desk" loading="lazy" /></a>
+            <div class="post-body"><span class="tag">Content &amp; Web</span><h3><a href="blog-post.html">Writing Blog Content That Ranks and Converts</a></h3><p>How to plan, write and structure articles that please both readers and Google.</p><div class="post-meta"><span>Emily Carter</span><span>Nov 12, 2026</span></div></div>
+          </article>
+          <article class="post-card reveal" data-cat="content">
+            <a href="blog-post.html" class="post-thumb"><img src="images/blog-web.jpg" alt="Designer working on a website layout" loading="lazy" /></a>
+            <div class="post-body"><span class="tag">Content &amp; Web</span><h3><a href="blog-post.html">7 Landing Page Mistakes Killing Your Conversions</a></h3><p>Small design and copy fixes that can double the number of visitors who take action.</p><div class="post-meta"><span>Mia Chen</span><span>Nov 5, 2026</span></div></div>
+          </article>
+          <article class="post-card reveal" data-cat="content">
+            <a href="blog-post.html" class="post-thumb"><img src="images/svc-email.jpg" alt="Person using a laptop and phone" loading="lazy" /></a>
+            <div class="post-body"><span class="tag">Content &amp; Web</span><h3><a href="blog-post.html">5 Email Automation Flows Every Business Needs</a></h3><p>Set these up once and they'll keep nurturing leads and recovering sales on autopilot.</p><div class="post-meta"><span>Emily Carter</span><span>Oct 29, 2026</span></div></div>
+          </article>
+          <article class="post-card reveal" data-cat="seo">
+            <a href="blog-post.html" class="post-thumb"><img src="images/w-dental.jpg" alt="Modern local clinic interior" loading="lazy" /></a>
+            <div class="post-body"><span class="tag">SEO</span><h3><a href="blog-post.html">Local SEO: How to Rank in the Google Map Pack</a></h3><p>A step-by-step checklist for local businesses that want more calls and walk-ins.</p><div class="post-meta"><span>Robert Hayes</span><span>Oct 22, 2026</span></div></div>
+          </article>
+          <article class="post-card reveal" data-cat="ads">
+            <a href="blog-post.html" class="post-thumb"><img src="images/w-saas.jpg" alt="B2B team working at their desks" loading="lazy" /></a>
+            <div class="post-body"><span class="tag">Paid Ads</span><h3><a href="blog-post.html">LinkedIn Ads for B2B: A Complete Playbook</a></h3><p>Targeting, ad formats and budgets that generate qualified B2B leads on LinkedIn.</p><div class="post-meta"><span>Daniel Brooks</span><span>Oct 15, 2026</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER CTA ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Get growth tips in your inbox</h2>
+            <p>One practical email a month. No spam, unsubscribe anytime.</p>
+          </div>
+          <form class="newsletter" style="min-width:320px; background:rgba(255,255,255,.15)">
+            <input type="email" placeholder="Your email address" required aria-label="Email" />
+            <button type="submit" aria-label="Subscribe" style="background:#fff;color:#1d4ed8">→</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-light"><span class="logo-mark">R</span><span>Ryan<strong>Marketing</strong></span></a>
+        <p>Data-driven digital marketing that helps businesses grow faster and smarter.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="services.html#seo">SEO</a><a href="services.html#social">Social Media</a><a href="services.html#ppc">PPC &amp; Paid Ads</a><a href="services.html#content">Content Marketing</a><a href="services.html#web">Web Design</a><a href="services.html#email">Email Marketing</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a><a href="index.html#work">Case Studies</a><a href="index.html#pricing">Pricing</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Monthly marketing tips, straight to your inbox.</p>
+        <form class="newsletter">
+          <input type="email" placeholder="Your email" required aria-label="Email" />
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span class="year"></span> Ryan Marketing. All rights reserved.</p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <a href="#" class="back-top" id="backTop" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
